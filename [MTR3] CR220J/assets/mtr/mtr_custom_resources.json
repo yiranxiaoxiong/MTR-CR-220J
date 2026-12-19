@@ -1,0 +1,26 @@
+{
+  "custom_trains": {
+    "cr220j": {
+      "name": "CR220J 复兴号 · 动力集中型动车组",
+      "color": "2DABCA",
+      "description": "FXD1D + ZE × (N−3) + CA + KZ | 26 m / 辆，建议 4 辆以上",
+      "base_train_type": "train_25_2",
+      "model": "mtr:cr220j/cr220j.obj",
+      "model_properties": "mtr:cr220j/properties.json",
+      "texture_id": "mtr:cr220j/palette",
+      "flipV": true,
+      "door_animation_type": "PLUG_FAST",
+      "render_door_overlay": false,
+      "rider_offset": 0.0,
+      "gangway_connection_id": "mtr:textures/entity/sp1900",
+      "train_barrier_id": "",
+      "has_gangway_connection": true,
+      "speed_sound_base_id": "class_802",
+      "speed_sound_count": 120,
+      "door_sound_base_id": "class_802",
+      "door_close_sound_time": 1,
+      "accel_sound_at_coast": false,
+      "const_playback_speed": false
+    }
+  }
+}

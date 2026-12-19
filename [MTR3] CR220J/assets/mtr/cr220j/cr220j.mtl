@@ -1,0 +1,40 @@
+newmtl palette
+Kd 1 1 1
+d 1
+map_Kd palette.png
+
+newmtl floor
+Kd 1 1 1
+d 1
+map_Kd floor.png
+
+newmtl wood
+Kd 1 1 1
+d 1
+map_Kd wood.png
+
+newmtl fxh
+Kd 1 1 1
+d 1
+map_Kd fxh.png
+
+newmtl cr
+Kd 1 1 1
+d 1
+map_Kd cr.png
+
+newmtl fxd
+Kd 1 1 1
+d 1
+map_Kd fxd.png
+
+newmtl kz
+Kd 1 1 1
+d 1
+map_Kd kz.png
+
+newmtl lh
+Kd 1 1 1
+d 1
+map_Kd lh.png
+
