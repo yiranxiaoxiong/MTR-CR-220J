@@ -3,25 +3,25 @@ Kd 1 1 1
 d 1
 map_Kd palette.png
 
+newmtl minimum
+Kd 1 1 1
+d 1
+map_Kd minimum.png
+
+newmtl cr_logo
+Kd 1 1 1
+d 1
+map_Kd cr_logo.png
+
 newmtl floor
 Kd 1 1 1
 d 1
 map_Kd floor.png
 
-newmtl wood
+newmtl font_fuxing
 Kd 1 1 1
 d 1
-map_Kd wood.png
-
-newmtl fxh
-Kd 1 1 1
-d 1
-map_Kd fxh.png
-
-newmtl cr
-Kd 1 1 1
-d 1
-map_Kd cr.png
+map_Kd font_fuxing.png
 
 newmtl fxd
 Kd 1 1 1
@@ -37,4 +37,29 @@ newmtl lh
 Kd 1 1 1
 d 1
 map_Kd lh.png
+
+newmtl wood
+Kd 1 1 1
+d 1
+map_Kd wood.png
+
+newmtl ys
+Kd 1 1 1
+d 1
+map_Kd ys.png
+
+newmtl ba
+Kd 1 1 1
+d 1
+map_Kd ba.png
+
+newmtl ar1
+Kd 1 1 1
+d 1
+map_Kd ar1.png
+
+newmtl qj
+Kd 1 1 1
+d 1
+map_Kd qj.png
 

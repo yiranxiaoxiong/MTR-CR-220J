@@ -1,0 +1,19 @@
+newmtl exterior
+Kd 1 1 1
+d 1
+map_Kd mtr:textures/entity/sp1900_connector_exterior.png
+
+newmtl side
+Kd 1 1 1
+d 1
+map_Kd mtr:textures/entity/sp1900_connector_side.png
+
+newmtl roof
+Kd 1 1 1
+d 1
+map_Kd mtr:textures/entity/sp1900_connector_roof.png
+
+newmtl floor
+Kd 1 1 1
+d 1
+map_Kd mtr:textures/entity/sp1900_connector_floor.png
